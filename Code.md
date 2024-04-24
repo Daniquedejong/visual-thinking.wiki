@@ -10,3 +10,9 @@ Nu:
 ```
   const method = data.method;
 ```
+
+Tot slot hebben we ook de file namen aangepast, zoals de files in het queries mapje. Deze heetten namelijk: url.js & url2.js
+Dit is natuurlijk niet best.
+Zo ziet de nieuwe naam eruit.
+
+<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/94d112a5-2b30-4c29-95d5-e58e2bf25697' width=15%>
