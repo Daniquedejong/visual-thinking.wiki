@@ -1,5 +1,5 @@
-
-# Week 10 - 20
+# Visual Thinking 🚀
+## DLC
 
 [🔍 Analyseren](https://github.com/Daniquedejong/visual-thinking/wiki/1.-Analyseren%F0%9F%94%8D)
 
