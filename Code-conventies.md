@@ -1,5 +1,4 @@
-# Week 11-20
-## Code Conventies
+# Code Conventies
 
 - Gitmojis gebruiken
 - Duidelijke commits
@@ -7,7 +6,7 @@
 - Custom properties gebruik van maken
 - Prettier gebruiken 
 
-## Afspraken
+# Afspraken
 
 We hebben nog wat overige afspraken vast gesteld samen.
 
