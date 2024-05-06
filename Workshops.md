@@ -14,15 +14,15 @@ Op maandag 6 mei hebben we van Krijn een les gehad over view transitions. Dit wo
 
 Wanneer je iets selecteert dan zou een stuk content langer worden en die nieuwe content laten zien, zonder dat het verschuift. Dit geeft met maar een paar regels code een hele cleane transition.
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/48599f1c-d8a9-4799-81d8-f0f9613a02bf' width=40%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/48599f1c-d8a9-4799-81d8-f0f9613a02bf' width=40%>
 
 
 Verder heeft hij nog wat uitgelegd over loading states.
 
 Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. Op deze manier is het voor de gebruiker gelijk duidelijk dat de pagina nog aan het laden is.
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/e9c30d00-a3ec-48c8-9507-f6f5e5ab1d23' width=40%>
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/f4552f26-018f-4f46-a9f4-4b3e7743bb03' width=40%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/e9c30d00-a3ec-48c8-9507-f6f5e5ab1d23' width=54%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/f4552f26-018f-4f46-a9f4-4b3e7743bb03' width=40%>
 
 
 
