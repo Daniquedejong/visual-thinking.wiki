@@ -7,7 +7,7 @@ Vandaag hebben we van Justus een korte les gehad over het filteren en maps in Ja
 
 > <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/3f44b028-58e3-4918-a15b-b40399b64876' width=40%>
 
-# Client-side scripting for ux
+# Client-side scripting for UX
 > Week 14
 
 Op maandag 6 mei hebben we van Krijn een les gehad over view transitions. Dit wordt nog niet door elke browser ondersteunt, maar Krijn zegt dat het over een jaar waarschijnlijk veel meer ondersteund zal zijn, dus hij wil ons dit meegeven. 
