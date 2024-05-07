@@ -25,7 +25,7 @@ Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. O
 > <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/f4552f26-018f-4f46-a9f4-4b3e7743bb03' width=40%>
 
 
-# GSAP - Cyd
+# GSAP -Plugin
 > Week 14
 
 
