@@ -29,3 +29,12 @@ Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. O
 > Week 14
 
 
+Tijdens de GSAP workshop van Cyd hebben we verschillende voorbeelden gezien van hoe je GSAP kunt gebruiken om prachtige animaties te maken. We hebben deze voorbeelden getest in CodePen, en ik zag een aantal animaties die ik graag zou willen gebruiken en aanpassen in mijn portfolio.
+
+
+> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/a812472b-67d8-421c-b9d1-dbd32a580810" width="40%">
+
+
+
+
+
