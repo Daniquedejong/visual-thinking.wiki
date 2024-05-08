@@ -1,7 +1,7 @@
 # Visual Thinking 🚀
 ## DLC
 
-[🔍 Analyseren](https://github.com/Daniquedejong/visual-thinking/wiki/1.-Analyseren%F0%9F%94%8D)
+[🔍 Analyseren](https://github.com/Daniquedejong/visual-thinking/wiki/1.-Analyseren-%F0%9F%94%8D)
 
 [🎨 Ontwerpen](https://github.com/Daniquedejong/visual-thinking/wiki/2.-Ontwerpen%F0%9F%8E%A8)
 
