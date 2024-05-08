@@ -9,7 +9,7 @@
 
 [🌍 Integreren](https://github.com/Daniquedejong/visual-thinking/wiki/4.-Integreren-%F0%9F%8C%8D)
 
-[📝 Testen](https://github.com/Daniquedejong/visual-thinking/wiki/5.-Testen%F0%9F%93%9D)
+[📝 Testen](https://github.com/Daniquedejong/visual-thinking/wiki/5.-Testen-%F0%9F%93%9D)
 
 
 ## Reviews 
