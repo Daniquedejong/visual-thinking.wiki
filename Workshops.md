@@ -28,13 +28,27 @@ Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. O
 # GSAP -Plugin
 > Week 14
 
-
 Tijdens de GSAP workshop van Cyd hebben we verschillende voorbeelden gezien van hoe je GSAP kunt gebruiken om prachtige animaties te maken. We hebben deze voorbeelden getest in CodePen, en ik zag een aantal animaties die ik graag zou willen gebruiken en aanpassen in mijn portfolio.
-
 
 > <img src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/a812472b-67d8-421c-b9d1-dbd32a580810" width="40%">
 
 
+# Progressive enhanced forms
+> Week 15
 
+> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/d61f2adc-c4fb-4adc-9096-327a1d0cb797" width="10%">
 
+Joost heeft een talk gegeven over hoe je op basis van html en sveltekit functies een goede progressive enhanced formulier kunt maken. Hierbij gaf hij ons handige tips om te gebruiken; 
+
+- [use:enhance](https://kit.svelte.dev/docs/form-actions#progressive-enhancement-customising-use-enhance). Dit is een functie van sveltekit, waardoor er goed gekeken wordt naar progressive enhancement. 
+
+- Constraint validation voor het stijlen van error meldingen van forms. 
+
+> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/a2f8de89-a7eb-4aee-b82c-a30cce997ffe" width="20%">
+
+- Form states (progressive disclosure). Een formulier die meer uitklapt als je dingen intypt.
+
+- Check code conventies van andere bedrijven.
+
+- Hosting javascript schrijven (js boek David lezen).
 
