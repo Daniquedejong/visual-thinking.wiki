@@ -36,7 +36,7 @@ Tijdens de GSAP workshop van Cyd hebben we verschillende voorbeelden gezien van 
 # Progressive enhanced forms
 > Week 15
 
-> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/d61f2adc-c4fb-4adc-9096-327a1d0cb797" width="10%">
+> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/d61f2adc-c4fb-4adc-9096-327a1d0cb797" width="40%">
 
 Joost heeft een talk gegeven over hoe je op basis van html en sveltekit functies een goede progressive enhanced formulier kunt maken. Hierbij gaf hij ons handige tips om te gebruiken; 
 
@@ -44,7 +44,7 @@ Joost heeft een talk gegeven over hoe je op basis van html en sveltekit functies
 
 - Constraint validation voor het stijlen van error meldingen van forms. 
 
-> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/a2f8de89-a7eb-4aee-b82c-a30cce997ffe" width="20%">
+> <img src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/a2f8de89-a7eb-4aee-b82c-a30cce997ffe" width="50%">
 
 - Form states (progressive disclosure). Een formulier die meer uitklapt als je dingen intypt.
 
