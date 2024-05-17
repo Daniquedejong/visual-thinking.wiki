@@ -8,3 +8,22 @@ Het is alweer de tweede week. Vandaag hebben we het gehad over de issues die Joo
 We hebben vorige week vrijdag een gesprek gehad met Charley. Toevallig ging een deel van ons gesprek over een belangrijke issue waar we aan gaan werken.
 
 We kijken elke dag met elkaar mee en helpen elkaar waar nodig. Op de dinsdag en donderdag richten we ons beide op de individuele opdracht.
+
+# Week 13
+Tijdens de meivakantie hebben we beide veel gewerkt aan onze individuele portfolio's. 
+
+# Week 14
+Na de vakantie hebben we weer even samen overlegd waar we mee bezig waren en wat er moest gaan gebeuren. We hebben beide onze eigen issues om aan te werken en we moeten in aparte branches gaan werken. Dit willen we oppakken.
+
+# Week 15
+We zijn officieel in het midden van onze meesterproef. Badr is druk bezig met het server-side maken van het filter systeem op de tekenmethodes pagina. Hij loopt hier en daar vast en zoekt dan ook optijd hulp waar nodig. 
+Danique is bezig met wat kleinere issues, maar gaat nu een grotere aanpakken. Namelijk het liken van bepaalde methodes. Volgende week zullen we onze vorderingen weer bespreken. 
+
+# Week 16
+..
+
+# Week 17
+..
+
+# Week 18
+..
