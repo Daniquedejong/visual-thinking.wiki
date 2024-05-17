@@ -2,7 +2,6 @@
 
 <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=15%>
 
-
 Fronteers bestaat sinds 2007. In het begin begonnen ze met makkelijke onderwerpen, maar dit werd al steeds moeilijker en zelfs bijna backend.
 Fronteers BE bestaat sinds 2010. 
 
@@ -27,6 +26,10 @@ Hij vertelt dat we voor bedrijven werken.
 Verder legt hij wat zaken uit die fdnd doen, zoals projecten met andere bedrijven, wie de co-teachers zijn en wat we tijdens het programma doen.
 
 ## Cyd 
+
+<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/a8b99bb2-3e76-445a-99ff-65c8088c3a2a' width=15%>
+
+
 In 2018 is Cyd van de HVA met de opleiding CMD afgestudeerd.
 Tijdens de studie heeft Cyd stage gelopen bij (Maties?), tegenover Artis. Hier kon ze elke dag naar leuke diertjes kijken.
 
@@ -77,96 +80,78 @@ Cyd wilde wat dingen aanpassen en stuurde terug: 'Wat als we dit zo gaan doen en
 
 De client vond het goed!
 
-Tips:
-Practice makes perfect
+**Tips**
 
-When in doubt chous ease out
+- Practice makes perfect
+- When in doubt chous ease out
+- Less is more
+- Be consistent not repetative
 
-Less is more
+**Overig**
+Cyd heeft bijna alles op Wordpress gemaakt.
 
-Be consistent not repetative
-
-Bijna alles op wordpress gemaakt
-
-3js
-Gsap
-Swal
-
+Ze gebruikt veel:
+- 3js
+- Gsap
 
 
-Jad:
-View transitions deep dive
+## Jad
 
-Web performance consulting
+<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/edd64afc-6723-4d99-8d67-b8912a1adefe' width=15%>
 
-Interactive learning performance
+Jad gaat iets vertellen over de View transitions.
 
-Javascript typescript html cas
+Hij doet momenteel aan Web performance consulting.
 
-Wandeling gedaan zuiden limburg
+Hij werkt veel met Javascript, typescript, html & css.
 
-Is iedereen zat van ai
+**Ai bot**
 
-Hotel geboekt en ai app gesprek
-Gevraagd fetch api en antwoord terug
-Wilde dat hij hem ging spammen dus probeerde dingen
-Toen met medewerker en die zei dat ze alles kon lezen
+Onlangs heeft Jad een wandeling gedaan in het zuiden van Limburg. Hier hebben ze een keer een Hotel geboekt en na de boeking kreeg hij een whatsapp bericht van de AI bot van het hotel.
+Hiermee ging hij een beetje spelen en kijken wat hij allemaal kon. Hij was de bot aan het spammen en vroeg veel dingen over code. De bot reageerde allemaal antwoorden terug. Op een gegeven moment kreeg hij een medewerker in de chat die vertelde dat ze alles mee kon lezen. 
 
-View transitions api
-Wat is het
-Easily transition two states of the dom
-Two snap shots and animating them
---
+**View transitions api**
 
-What it solves
-Twee dingen nodig om te animaten
+Wat is het?
+- Easily transition two states of the dom
+- Two snap shots and animating them
 
-Experiences it unlocks
-Two images is easier than the dom
+**Live coding**
 
-Live coding
+Jad heeft de title veranderd en nu kan hij gaan animeren.
 
-Veranderde de titel en nu animeren
-De browser maakt screenshots en met de view transition kan je deze in elkaar laten animeren
+De browser maakt screenshots en met de view transition kan je deze in elkaar laten animeren.
+
 Als je hem tussendoor op pauze zet dan zie je dat de view transition eroverheen zit.
-Animaten alleen maar images
 
-Nu de oude img links uit vliegen en de tweede van rechts naar binnen
+We animaten eigenlijk alleen maar images.
 
-Old: 
-animation:
-fade out, ease out, both 90ms, slide to left
+**Cards animating**
 
-Keyframes slide to left
-Transform : translatex(-30px)
+Browser maakt 4 screenshots.
+Old en nieuw van de root (alles?) en de heading (title).
 
-Hetzelfde gebeurd met fade in, maar dan aangepast
+Jad liet ons zien hoe je als je een card delete dat je met view transitions een andere card er weer overheen kon laten sliden.
+Dit deed hij met keyframes. 
 
-Hierna werkte het niet helemaal en moest hij de naam van root naar heading veranderen. Dit werkte.
+**Overig**
 
-Browser maakt 4 screenshots
-Old en nieuw van de root (alles?) en de heading (title)
+- Startviewtransition kan dark naar light mode veranderen.
+- Er komt een nieuwe pagina als je op een link klikt. Er komt een circel die groter wordt omheen naar de nieuwe pagina. De rondjes worden groter met clippath.
 
+**Andere scenarios** 
 
-Hierna liet hij zien hoe hij items verwijderde en dat de overige cards er dan overheen sliden.
+- Css grid
+- Back button nav
 
-Startviewtransition kan dark naar light mode doen
+**Conclusie**
 
+- Flexibele api
 
-Nieuwe pagina als je op een link klikt dan komt er een circel die groter wordt omheen naar de nieuwe pagina
-Met clippath de rondjes groter maken
+**Future work**
+ 
+- View transitins for multuple page apps
+- View tranistion type
 
-Other scenarios: 
-Css grid
-Back button nav
-
-Conclusie:
-Flexibele api
-
-
-Furutre work 
-View transitins for multuple page apps
-View tranistion type
-
-References and inspiration
-Bramus talks
+**References and inspiration**
+- Bramus talks
