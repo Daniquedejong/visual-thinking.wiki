@@ -1,6 +1,6 @@
 ## Intro fronteers
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=15%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=30%>
 
 Fronteers bestaat sinds 2007. In het begin begonnen ze met makkelijke onderwerpen, maar dit werd al steeds moeilijker en zelfs bijna backend.
 Fronteers BE bestaat sinds 2010. 
@@ -14,7 +14,7 @@ Cyd Stumpel en Jad Joubran zullen wat vertellen.
 
 ## Justus
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/6b540ca7-b1ea-439f-ad68-a51b9e68e5b0' width=15%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/6b540ca7-b1ea-439f-ad68-a51b9e68e5b0' width=30%>
 
 
 Justus heeft wat uitleg gegeven over fdnd en dat we de enige hbo frontend opleiding in Nederland zijn.
@@ -27,7 +27,7 @@ Verder legt hij wat zaken uit die fdnd doen, zoals projecten met andere bedrijve
 
 ## Cyd 
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/a8b99bb2-3e76-445a-99ff-65c8088c3a2a' width=15%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/a8b99bb2-3e76-445a-99ff-65c8088c3a2a' width=30%>
 
 
 In 2018 is Cyd van de HVA met de opleiding CMD afgestudeerd.
@@ -97,7 +97,7 @@ Ze gebruikt veel:
 
 ## Jad
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/edd64afc-6723-4d99-8d67-b8912a1adefe' width=15%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/edd64afc-6723-4d99-8d67-b8912a1adefe' width=30%>
 
 Jad gaat iets vertellen over de View transitions.
 
