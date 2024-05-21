@@ -53,7 +53,7 @@ Joost heeft een talk gegeven over hoe je op basis van html en sveltekit functies
 - Hosting javascript schrijven (js boek David lezen).
 
 
-# Intro fronteers
+# Fronteers
 > Week 15
 
 > <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=30%>
