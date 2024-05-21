@@ -20,7 +20,7 @@ We zijn officieel in het midden van onze meesterproef. Badr is druk bezig met he
 Danique is bezig met wat kleinere issues, maar gaat nu een grotere aanpakken. Namelijk het liken van bepaalde methodes. Volgende week zullen we onze vorderingen weer bespreken. 
 
 # Week 16
-..
+Aan het begin van week 16 hebben we weer samengezeten en besproken wat we gaan doen. We zijn momenteel beide druk bezig met eigen issues. Badr is nog met het filtersysteem bezig en Danique is bezig met posten naar Hygraph. We hebben nog eens goed gekeken naar het projectboard en zagen dat er nog 2 must haves bij de to do list staan. We hebben afgesproken dat als je klaar bent met je huidige issue, dat je aan de slag gaat met deze must haves.
 
 # Week 17
 ..
