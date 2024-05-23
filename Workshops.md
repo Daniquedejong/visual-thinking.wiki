@@ -211,3 +211,11 @@ Dit deed hij met keyframes.
 
 **References and inspiration**
 - Bramus talks
+
+
+# You don't know Javascript yet
+> Week 16
+
+Vandaag zijn we samen gaan zitten met een klein groepje om het boek 'You don't know JS yet' van Kyle Simpson door te nemen. In dit boek wordt de hele basis en meer van Javascript uitgelegd. Wij vinden allemaal dat we nog wel wat lessen kunnen gebruiken, dus besloten dat we mee gingen doen met David's goede idee. We hebben het volgende besproken.
+
+- 
