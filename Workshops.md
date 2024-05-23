@@ -218,4 +218,12 @@ Dit deed hij met keyframes.
 
 Vandaag zijn we samen gaan zitten met een klein groepje om het boek 'You don't know JS yet' van Kyle Simpson door te nemen. In dit boek wordt de hele basis en meer van Javascript uitgelegd. Wij vinden allemaal dat we nog wel wat lessen kunnen gebruiken, dus besloten dat we mee gingen doen met David's goede idee. We hebben het volgende besproken.
 
-- 
+- "The best way to learn JS is to start writing JS." (Hoofdstuk 2)
+
+- Each file is a program. Dit houdt in dat bijna elke website die je gebruikt bestaat uit meerdere JS files. Mensen denken vaak dat de hele applicatie een programma is.
+
+- Values werken alleen met backticks (`).
+
+- Bij een array werkt het zo: 0=1 en undefined zit niks in.
+
+- Block scoping: let verschilt van var. Var kan je uit de functie loggen en let niet. Let heeft dus limieten. 
