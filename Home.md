@@ -18,6 +18,10 @@
 
 [Opdrachtgever meetings](https://github.com/Daniquedejong/visual-thinking/wiki/Opdrachtgever-meetings)
 
+## Workshops
+
+[Workshops]()
+
 
 ## Standups
 
