@@ -22,7 +22,7 @@ Danique is bezig met wat kleinere issues, maar gaat nu een grotere aanpakken. Na
 # Week 16
 Aan het begin van week 16 hebben we weer samengezeten en besproken wat we gaan doen. We zijn momenteel beide druk bezig met eigen issues. Badr is nog met het filtersysteem bezig en Danique is bezig met posten naar Hygraph. We hebben nog eens goed gekeken naar het projectboard en zagen dat er nog 2 must haves bij de to do list staan. We hebben afgesproken dat als je klaar bent met je huidige issue, dat je aan de slag gaat met deze must haves.
 
-<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/1edc5d31-239d-4041-b204-0aca628ef13f' width=40%>
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/1edc5d31-239d-4041-b204-0aca628ef13f' width=20%>
 
 
 # Week 17
