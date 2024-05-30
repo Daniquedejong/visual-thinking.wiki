@@ -290,5 +290,16 @@ actors[2] = "Tom Cruise"; // OK :(
 actors = []; // Error!
 ```
 
+# You don't know JS yet - meeting 2
+> 30/05
+
+<img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/3eb2893f-8ace-4a78-85a8-98193f7766b9' width=30%>
+
+
+Vandaag was de tweede club meeting! We gingen weer met een groepje het boek bespreken. We gingen gezamenlijk weer door de volgende hoofdstukken en hebben hier veel van opgestoken.
+
+
+**Functions**
+
 
 
