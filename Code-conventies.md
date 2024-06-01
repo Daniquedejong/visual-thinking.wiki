@@ -2,9 +2,11 @@
 
 - Gitmojis gebruiken
 - Duidelijke commits
-- comments toevoegen in je code
+- Comments toevoegen in je code
 - Custom properties gebruik van maken
 - Prettier gebruiken 
+- kleine PR maken zodat we geen conflict merges krijgen
+- Elkaar hulp vragen
 
 # Afspraken
 
@@ -13,4 +15,5 @@ We hebben nog wat overige afspraken vast gesteld samen.
 - Maandag, woensdag en vrijdag aan de gezamenlijke opdracht.
 - Dinsdag en donderdag aan de individuele opdracht.
 - Communiceren als je ergens mee vast loopt. 
+
 
