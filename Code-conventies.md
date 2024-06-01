@@ -6,7 +6,7 @@
 - Custom properties gebruik van maken
 - Prettier gebruiken 
 - kleine PR maken zodat we geen conflict merges krijgen
-- Elkaar hulp vragen
+- Elkaar voor hulp vragen
 
 # Afspraken
 
