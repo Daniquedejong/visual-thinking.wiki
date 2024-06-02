@@ -8,6 +8,17 @@
 - kleine PR maken zodat we geen conflict merges krijgen
 - Elkaar voor hulp vragen
 
+## Gitmojis
+
+We hebben deze emojis gekozen om te gebruike;
+
+- ♻️ Refactoring
+- 🚧 Bouwen
+- 🔥 Nieuwe functie
+- 💄 Styling
+- 🐛 bugs fixes
+
+
 # Afspraken
 
 We hebben nog wat overige afspraken vast gesteld samen.
