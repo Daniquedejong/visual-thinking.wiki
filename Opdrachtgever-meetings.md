@@ -1,4 +1,5 @@
 # Meetings
+## Notities
 > Week 11
 
 We hebben samen met Charley gezeten en wat vragen gesteld. Hierna kunnen we lekker aan de slag gaan.
@@ -26,10 +27,8 @@ _Pdf's gaat ze sturen naar me._
 - Filter moeten we aanpassen zodat we op meer categorieën kunnen filteren.
 - Badr gaat zijn nieuwe ontwerp van artikelen toepassen.
 
-
-***
-
-We hebben deze week regelmatig gesprekken gehad met Charley en vooral met Joost, die als liaison met de opdrachtgever Charley speelt en alle PR's samenvoegt.
+## Contact met Opdrachtgever
+> Badr 
 
 Ik heb zelf vaak met Joost gesproken, voornamelijk over de filterfunctie die ik had gemaakt. Eerst had ik een client-side filter ontwikkeld en hiervan een pull request (PR) gemaakt. Na feedback kreeg ik het advies om de filterfunctie server-side te maken met form action. Dit heb ik vervolgens uitgevoerd. Ik heb Joost steeds op de hoogte gehouden van de obstakels die ik tegenkwam en mijn voortgang tijdens het bouwen van deze filter. Hieronder zie je enkele gesprekken die ik met Joost en Charley heb gehad.
 
@@ -38,6 +37,19 @@ Ik heb zelf vaak met Joost gesproken, voornamelijk over de filterfunctie die ik 
 Hieronder laten we de opdrachtgever weten dat de Filter af is en werkend is;
 
 > <img width="800" alt="Scherm­afbeelding 2024-05-26 om 12 37 27" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/bddabf6a-ff94-40d6-82fa-ae3ea0e1772c">
+
+
+***
+
+Charley wordt ook als reviewer gezet op mijn PR's en daar houden we ook soort van contact waar ze feedback geeft op mijn veranderingen en waar ik deze noteer en soms als issue inschiet en ook verwerk. Zie hieronder gesprekken
+
+> <img width="891" alt="Scherm­afbeelding 2024-06-02 om 11 02 36" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/d5489a01-71ac-4e7d-b631-3e7a831c80f4">
+
+
+Hier had een vraag over een bepaalde issue waar ik charley heb gevraagd en deze heb verwerkt en daarna de resultaat liet zien 
+
+> <img width="891" alt="Scherm­afbeelding 2024-06-02 om 10 56 24" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/c57887a6-5250-403c-8524-4c3036948b96">
+
 
 
 
