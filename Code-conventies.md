@@ -10,7 +10,7 @@
 
 ## Gitmojis
 
-We hebben deze emojis gekozen om te gebruike;
+We hebben deze emojis gekozen om te gebruiken bij onze PR's/Commits;
 
 - ♻️ Refactoring
 - 🚧 Bouwen
