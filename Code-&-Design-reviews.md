@@ -2,11 +2,15 @@
 ## Minicursussen
 > Badr
 
-Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussenpagina](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) te presenteren. Ik legde duidelijk uit dat deze pagina was oorspronkelijk kort en simpel met JavaScript gemaakt, zodat je door slides kon swipen. Zonder JavaScript was de pagina niet bruikbaar. Daarom heb ik deze pagina geherstructureerd en dynamisch gemaakt, wat betekende dat ik dezelfde styling niet kon behouden en een nieuw ontwerp moest maken, dat ik snel in de code heb geïmplementeerd, deze pagina was natuurlijk beter voor de eindgebruiker en ook responsive en beter dan de vorige oude versie.
+Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussen](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) pagina te presenteren. Ik legde duidelijk uit dat deze pagina was oorspronkelijk kort en simpel met JavaScript gemaakt, zodat je door slides kon swipen. Zonder JavaScript was de pagina niet bruikbaar. Daarom heb ik deze pagina geherstructureerd en dynamisch gemaakt, wat betekende dat ik dezelfde styling niet kon behouden en een nieuw ontwerp moest maken, dat ik snel in de code heb geïmplementeerd, deze pagina was natuurlijk beter voor de eindgebruiker en ook responsive en beter dan de vorige oude versie.
 
 Heel simpel ik heb tegen Charley gezegd dat ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker.
 
 Het nieuwe ontwerp dat ik heb gemaakt, is veel gebruiksvriendelijker. Charley vond dit nieuwe ontwerp goed en gaf toestemming om het te gebruiken in plaats van het oude.
+
+> <img width="1000" alt="Scherm­afbeelding 2024-06-05 om 14 23 26" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/5dfdd56c-50e8-4667-9886-98aceb7b4207">
+
+> _Minicursussen nieuwe ontwerp_
 
 ## Pull request review 
 > Danique
@@ -32,7 +36,10 @@ Zo ziet de nieuwe naam eruit.
 ##  Filter 
 > Badr
 
-Deze week 16 heb ik mijn studiegenoot Danique eindelijk mijn filter gepresenteerd. Ze was blij omdat het goed werkt. Ik heb haar mijn code laten zien zodat ze deze mogelijk kan gebruiken voor haar eigen project. Daarnaast heb ik uitgelegd waarom de server-side filter beter is dan de client-side versie die ik eerst had gemaakt: de server-side filter is efficiënter, vermindert de belasting op de client, en kan beter omgaan met grote datasets.
+Deze week, in week 16, heb ik mijn studiegenoot Danique eindelijk mijn filter gepresenteerd. Ze was erg blij omdat het filter goed werkt en precies doet wat het moet doen. Tijdens onze sessie heb ik haar mijn code laten zien en uitgelegd hoe het werkt, zodat ze deze mogelijk ook kan gebruiken voor haar eigen project. Ze vond de code zeer nuttig en overweegt om deze in haar werk te integreren.
+
+Daarnaast heb ik uitgebreid uitgelegd waarom ik heb gekozen voor een server-side filter in plaats van een client-side versie, die ik eerst had gemaakt. Ik legde uit dat de server-side filter efficiënter is omdat het de belasting op de client vermindert en de prestaties verbetert, vooral bij grotere datasets. Dit komt omdat de data op de server wordt verwerkt en gefilterd voordat het naar de client wordt gestuurd, waardoor de client minder werk hoeft te doen en de gebruiker een soepelere ervaring heeft.
+
 
 
 
