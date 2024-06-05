@@ -2,7 +2,9 @@
 ## Minicursussen
 > Badr
 
-Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussenpagina](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) te presenteren. Ik legde duidelijk uit waarom ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker.
+Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussenpagina](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) te presenteren. Ik legde duidelijk uit dat deze pagina was oorspronkelijk kort en simpel met JavaScript gemaakt, zodat je door slides kon swipen. Zonder JavaScript was de pagina niet bruikbaar. Daarom heb ik deze pagina geherstructureerd en dynamisch gemaakt, wat betekende dat ik dezelfde styling niet kon behouden en een nieuw ontwerp moest maken, dat ik snel in de code heb geïmplementeerd, deze pagina was natuurlijk beter voor de eindgebruiker en ook responsive en beter dan de vorige oude versie.
+
+Heel simpel ik heb tegen Charley gezegd dat ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker.
 
 Het nieuwe ontwerp dat ik heb gemaakt, is veel gebruiksvriendelijker. Charley vond dit nieuwe ontwerp goed en gaf toestemming om het te gebruiken in plaats van het oude.
 
