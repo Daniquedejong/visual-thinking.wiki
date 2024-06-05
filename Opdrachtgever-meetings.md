@@ -5,15 +5,19 @@
 We hebben samen met Charley gezeten en wat vragen gesteld. Hierna kunnen we lekker aan de slag gaan.
 
 * Hoe zit het met de consistency van focus states? Wil je verschillende borders en kleuren?
+
 _Charley wil de passende kleuren per pagina als focus lijn onderaan. Verder kan de lijn van de nav wel dunner dan de lijnen van de pagina's zelf (bijvoorbeeld artikelen)._
 
 * Kan je het footer logo aanpassen in canva? Het gaat om de hoofdletters.
+
 _Dit mag in statische html._
 
 * Wat bedoel je met 'bronnen uit hygraph laten zien en linken?
+
 _Hiermee wordt bedoelt dat er in hygraph sources zijn aangemaakt. Onderaan elke methode wil ze de bijbehorende bron hebben. Sommige bronnen worden dan een hyperlink en sommige gewoon tekst._
 
 * Mogen we de pdf's van elke methode?
+
 _Pdf's gaat ze sturen naar me._
 
 **Overige feedback:**
