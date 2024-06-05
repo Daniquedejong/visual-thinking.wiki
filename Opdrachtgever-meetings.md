@@ -2,25 +2,32 @@
 ## Notities
 > Week 11
 
-We hebben samen met Charley gezeten en wat vragen gesteld. Hierna kunnen we lekker aan de slag gaan.
+We hebben samen met Charley gezeten en wat vragen gesteld. Hierna kunnen we lekker aan de slag gaan. We hebben van tevoren wat vragen geschreven om deze te stellen tijdens onze gesprek.
 
-* Hoe zit het met de consistency van focus states? Wil je verschillende borders en kleuren?
+***
 
-_Charley wil de passende kleuren per pagina als focus lijn onderaan. Verder kan de lijn van de nav wel dunner dan de lijnen van de pagina's zelf (bijvoorbeeld artikelen)._
 
-* Kan je het footer logo aanpassen in canva? Het gaat om de hoofdletters.
+_* Hoe zit het met de consistency van focus states? Wil je verschillende borders en kleuren?_
 
-_Dit mag in statische html._
+Charley wil de passende kleuren per pagina als focus lijn onderaan. Verder kan de lijn van de nav wel dunner dan de lijnen van de pagina's zelf (bijvoorbeeld artikelen).
 
-* Wat bedoel je met 'bronnen uit hygraph laten zien en linken?
+_* Kan je het footer logo aanpassen in canva? Het gaat om de hoofdletters._
 
-_Hiermee wordt bedoelt dat er in hygraph sources zijn aangemaakt. Onderaan elke methode wil ze de bijbehorende bron hebben. Sommige bronnen worden dan een hyperlink en sommige gewoon tekst._
+Dit mag in statische html.
 
-* Mogen we de pdf's van elke methode?
+_* Wat bedoel je met 'bronnen uit hygraph laten zien en linken?_
 
-_Pdf's gaat ze sturen naar me._
+Hiermee wordt bedoelt dat er in hygraph sources zijn aangemaakt. Onderaan elke methode wil ze de bijbehorende bron hebben. Sommige bronnen worden dan een hyperlink en sommige gewoon tekst.
 
-**Overige feedback:**
+_* Mogen we de pdf's van elke methode?_
+
+Pdf's gaat ze sturen naar me.
+
+_* Wat vind je van de nieuwe minicursussen pagina (design)?_
+
+Mooi je mag deze design houden.
+
+### Overige feedback:
 
 - De hover van de methodes mag hetzelfde als die van artikelen.
 - De linkjes in artikelen mogen de zelfde kleur als de tekst. 
