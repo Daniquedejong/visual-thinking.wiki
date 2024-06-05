@@ -30,7 +30,7 @@ Zo ziet de nieuwe naam eruit.
 ##  Filter 
 > Badr
 
-Deze week heb ik mijn studiegenoot Danique eindelijk mijn filter gepresenteerd. Ze was blij omdat het goed werkt. Ik heb haar mijn code laten zien zodat ze deze mogelijk kan gebruiken voor haar eigen project. Daarnaast heb ik uitgelegd waarom de server-side filter beter is dan de client-side versie die ik eerst had gemaakt: de server-side filter is efficiënter, vermindert de belasting op de client, en kan beter omgaan met grote datasets.
+Deze week 16 heb ik mijn studiegenoot Danique eindelijk mijn filter gepresenteerd. Ze was blij omdat het goed werkt. Ik heb haar mijn code laten zien zodat ze deze mogelijk kan gebruiken voor haar eigen project. Daarnaast heb ik uitgelegd waarom de server-side filter beter is dan de client-side versie die ik eerst had gemaakt: de server-side filter is efficiënter, vermindert de belasting op de client, en kan beter omgaan met grote datasets.
 
 
 
