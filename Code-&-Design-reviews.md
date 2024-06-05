@@ -1,4 +1,4 @@
-# design/code -Presenteren
+# Code/design -Presentatie
 > Badr
 
 Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussenpagina](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) te presenteren. Ik legde duidelijk uit waarom ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker.
