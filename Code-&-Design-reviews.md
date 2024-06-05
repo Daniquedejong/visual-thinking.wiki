@@ -25,5 +25,11 @@ Zo ziet de nieuwe naam eruit.
 
 <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/94d112a5-2b30-4c29-95d5-e58e2bf25697' width=40%>
 
+# Filter 
+> Week 16
+
+Deze week heb ik mijn studiegenoot Danique eindelijk mijn filter gepresenteerd. Ze was blij omdat het goed werkt. Ik heb haar mijn code laten zien zodat ze deze mogelijk kan gebruiken voor haar eigen project. Daarnaast heb ik uitgelegd waarom de server-side filter beter is dan de client-side versie die ik eerst had gemaakt: de server-side filter is efficiënter, vermindert de belasting op de client, en kan beter omgaan met grote datasets.
+
+
 
 
