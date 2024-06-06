@@ -2,9 +2,11 @@
 ## Minicursussen
 > Badr
 
-Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussen](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) pagina te presenteren. Ik legde duidelijk uit dat deze pagina was oorspronkelijk kort en simpel met JavaScript gemaakt, zodat je door slides kon swipen. Zonder JavaScript was de pagina niet bruikbaar. Daarom heb ik deze pagina geherstructureerd en dynamisch gemaakt, wat betekende dat ik dezelfde styling niet kon behouden en een nieuw ontwerp moest maken, dat ik snel in de code heb geïmplementeerd, deze pagina was natuurlijk beter voor de eindgebruiker en ook responsive en beter dan de vorige oude versie.
+Tijdens ons gesprek met opdrachtgever Charley heb ik de tijd genomen om het nieuwe ontwerp van de [minicursussen](https://visual-thinking-three.vercel.app/minicursussen/basisvormen) pagina te presenteren. 
 
-Heel simpel ik heb tegen Charley gezegd dat ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker.
+Ik legde duidelijk uit dat deze pagina was met JavaScript gemaakt, zodat je door slides kon swipen. Zonder JavaScript was de pagina niet bruikbaar. Daarom heb ik deze pagina geherstructureerd en dynamisch gemaakt, wat betekende dat ik dezelfde styling niet kon behouden en een nieuw ontwerp moest maken, dat ik snel in de code heb geïmplementeerd aangezien de website al live was, deze pagina was natuurlijk beter voor de eindgebruiker en ook responsive en beter dan de vorige oude versie en consistent met de andere pagina's.
+
+Heel simpel ik heb tegen Charley gezegd dat ik het oude ontwerp had gewijzigd: de oude versie gebruikte JavaScript, waardoor de pagina onbruikbaar was wanneer JavaScript was uitgeschakeld, wat nadelig was voor de eindgebruiker, en de oude versie niet echt consistent was met de website.
 
 Het nieuwe ontwerp dat ik heb gemaakt, is veel gebruiksvriendelijker. Charley vond dit nieuwe ontwerp goed en gaf toestemming om het te gebruiken in plaats van het oude.
 
