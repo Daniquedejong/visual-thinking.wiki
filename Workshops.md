@@ -56,22 +56,18 @@ Joost heeft een talk gegeven over hoe je op basis van html en sveltekit functies
 # Fronteers
 > Week 15
 
-> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=30%>
-
 Fronteers bestaat sinds 2007. In het begin begonnen ze met makkelijke onderwerpen, maar dit werd al steeds moeilijker en zelfs bijna backend.
 Fronteers BE bestaat sinds 2010. 
 
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/16b830bc-63f8-47c2-a671-9b5d2de0bf4e' width=30%>
+
 > Upcoming event: 12 september, Utrecht, Fronteers NL meetup
 
-Ze zoeken nog speakers en hosts zoals fdnd.
-Op Fronteers.nl staat alle info.
+Ze zoeken nog speakers en hosts zoals fdnd. Op Fronteers.nl staat alle info. Cyd Stumpel en Jad Joubran zullen wat vertellen.
 
-Cyd Stumpel en Jad Joubran zullen wat vertellen.
-
-# Justus
+##  Justus
 
 > <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/6b540ca7-b1ea-439f-ad68-a51b9e68e5b0' width=30%>
-
 
 Justus heeft wat uitleg gegeven over fdnd en dat we de enige hbo frontend opleiding in Nederland zijn.
 De tweede is onderweg.
@@ -81,9 +77,7 @@ Hij vertelt dat we voor bedrijven werken.
 
 Verder legt hij wat zaken uit die fdnd doen, zoals projecten met andere bedrijven, wie de co-teachers zijn en wat we tijdens het programma doen.
 
-# Cyd 
-
-> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/a8b99bb2-3e76-445a-99ff-65c8088c3a2a' width=30%>
+## Cyd 
 
 
 In 2018 is Cyd van de HVA met de opleiding CMD afgestudeerd.
@@ -150,16 +144,12 @@ Ze gebruikt veel:
 - 3js
 - Gsap
 
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/a8b99bb2-3e76-445a-99ff-65c8088c3a2a' width=30%>
 
-# Jad
 
-> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/edd64afc-6723-4d99-8d67-b8912a1adefe' width=30%>
+## Jad
 
-Jad gaat iets vertellen over de View transitions.
-
-Hij doet momenteel aan Web performance consulting.
-
-Hij werkt veel met Javascript, typescript, html & css.
+Jad gaat iets vertellen over de View transitions. Hij doet momenteel aan Web performance consulting. Hij werkt veel met Javascript, typescript, html & css.
 
 **Ai bot**
 
@@ -184,11 +174,9 @@ We animaten eigenlijk alleen maar images.
 
 **Cards animating**
 
-Browser maakt 4 screenshots.
-Old en nieuw van de root (alles?) en de heading (title).
+Browser maakt 4 screenshots. Old en nieuw van de root (alles?) en de heading (title).
 
-Jad liet ons zien hoe je als je een card delete dat je met view transitions een andere card er weer overheen kon laten sliden.
-Dit deed hij met keyframes. 
+Jad liet ons zien hoe je als je een card delete dat je met view transitions een andere card er weer overheen kon laten sliden. Dit deed hij met keyframes. 
 
 **Overig**
 
@@ -212,12 +200,12 @@ Dit deed hij met keyframes.
 **References and inspiration**
 - Bramus talks
 
+> <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/edd64afc-6723-4d99-8d67-b8912a1adefe' width=30%>
 
 # You don't know JS yet
 > 23/05
 
 <img src='https://github.com/Daniquedejong/visual-thinking/assets/112856683/3eb2893f-8ace-4a78-85a8-98193f7766b9' width=30%>
-
 
 - "The best way to learn JS is to start writing JS." (Hoofdstuk 2)
 
