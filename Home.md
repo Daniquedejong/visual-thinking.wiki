@@ -24,6 +24,8 @@
 
 [Workshops]()
 
+[JS Studie ‐Club](https://github.com/Daniquedejong/visual-thinking/wiki/JS-Studie-%E2%80%90Club)
+
 
 ## Standups
 
