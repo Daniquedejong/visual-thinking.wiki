@@ -26,7 +26,9 @@ Aan het begin van week 16 hebben we weer samengezeten en besproken wat we gaan d
 
 
 # Week 17
-Deze week waren we steeds meer dingen aan het afronden. Badr heeft eindelijk het filtersysteem afgerond en functioneel gekregen. Danique is nog steeds bezig met het posten naar Hygraph. We hebben samen de laatste details van de must-have issues doorgenomen en gaan hiermee verder. Het voelt goed om de vooruitgang te zien en we zijn tevreden met wat we tot nu toe hebben bereikt.
+Deze week waren we steeds meer dingen aan het afronden. Badr heeft eindelijk het filtersysteem afgerond en functioneel gekregen. Danique is nog steeds bezig met het posten naar Hygraph. We hebben samen de laatste details van de must-have issues doorgenomen en gaan hiermee verder. 
+
+Het voelt goed om de vooruitgang te zien en we zijn tevreden met wat we tot nu toe hebben bereikt.
 
 # Week 18
 De (bijna) laatste week hebben we besteed aan het afronden en werken aan openstaande issues en documenteren. We hebben een kampvuursessie ingepland om onze vorderingen en de algehele samenwerking te evalueren. Het was een drukke periode, maar we zijn trots op wat we samen hebben neergezet. We hebben veel geleerd.
