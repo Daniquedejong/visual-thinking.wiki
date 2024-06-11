@@ -56,11 +56,13 @@ Charley wordt ook als reviewer gezet op mijn PR's en daar houden we ook soort va
 
 > <img width="891" alt="Scherm­afbeelding 2024-06-02 om 11 02 36" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/d5489a01-71ac-4e7d-b631-3e7a831c80f4">
 
-
 Hier had een vraag over een bepaalde issue waar ik charley heb gevraagd en deze heb verwerkt en daarna de resultaat liet zien 
 
 > <img width="891" alt="Scherm­afbeelding 2024-06-02 om 10 56 24" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/c57887a6-5250-403c-8524-4c3036948b96">
 
+Hier had ik wat andere suggesties voor het stylen van quotes en heb ik hier soort van ontwerpen gemaakt en deze met mijn opdrachtgever gedeeld  om te kijken of ze deze goed zou vinden. alles te zien hieronder;
+
+> <img width="898" alt="Scherm­afbeelding 2024-06-11 om 15 34 15" src="https://github.com/Daniquedejong/visual-thinking/assets/112857932/01040353-7b0a-4d41-82d3-c54f3d437da4">
 
 
 
